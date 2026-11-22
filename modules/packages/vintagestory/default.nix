@@ -28,11 +28,12 @@
       }:
       let
         pname = "vintagestory";
-        version = "1.22.7";
+        branch = "pre";
+        version = "1.23.0-pre.1";
 
         src = fetchurl {
-          url = "https://cdn.vintagestory.at/gamefiles/stable/vs_client_linux-x64_${version}.tar.gz";
-          hash = "sha256-SDzGgnpQwIxcQczQJixvEiPBBOVMpxNcRmBSeNifXeE=";
+          url = "https://cdn.vintagestory.at/gamefiles/${branch}/vs_client_linux-x64_${version}.tar.gz";
+          hash = "sha256-8DAUFleKMVmBgXYzjrGW/4kblwXfC5kptT9peeorLvE=";
         };
 
         runtimeLibs = [
